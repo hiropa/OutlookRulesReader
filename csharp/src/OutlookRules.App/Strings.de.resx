@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute name="msdata:Ordinal" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="MenuFile" xml:space="preserve"><value>_Datei</value></data>
+  <data name="MenuEdit" xml:space="preserve"><value>_Bearbeiten</value></data>
+  <data name="MenuView" xml:space="preserve"><value>_Ansicht</value></data>
+  <data name="MenuHelp" xml:space="preserve"><value>_Hilfe</value></data>
+  <data name="MenuOpen" xml:space="preserve"><value>Öffnen…</value></data>
+  <data name="MenuSave" xml:space="preserve"><value>_Speichern</value></data>
+  <data name="MenuSaveAs" xml:space="preserve"><value>Speichern _unter…</value></data>
+  <data name="MenuExport" xml:space="preserve"><value>_Exportieren…</value></data>
+  <data name="MenuExit" xml:space="preserve"><value>_Beenden</value></data>
+  <data name="MenuUndo" xml:space="preserve"><value>_Rückgängig</value></data>
+  <data name="MenuRedo" xml:space="preserve"><value>_Wiederholen</value></data>
+  <data name="MenuAddRule" xml:space="preserve"><value>Regel _hinzufügen</value></data>
+  <data name="MenuDuplicateRule" xml:space="preserve"><value>Regel _duplizieren</value></data>
+  <data name="MenuDeleteRule" xml:space="preserve"><value>Regel _löschen</value></data>
+  <data name="MenuRenameRule" xml:space="preserve"><value>Regel _umbenennen…</value></data>
+  <data name="MenuMoveUp" xml:space="preserve"><value>Nach _oben</value></data>
+  <data name="MenuMoveDown" xml:space="preserve"><value>Nach _unten</value></data>
+  <data name="MenuAddElement" xml:space="preserve"><value>_Element hinzufügen…</value></data>
+  <data name="MenuTheme" xml:space="preserve"><value>_Design</value></data>
+  <data name="MenuThemeAuto" xml:space="preserve"><value>_Automatisch (folgt Windows)</value></data>
+  <data name="MenuThemeLight" xml:space="preserve"><value>_Hell</value></data>
+  <data name="MenuThemeDark" xml:space="preserve"><value>_Dunkel</value></data>
+  <data name="MenuLanguage" xml:space="preserve"><value>_Sprache</value></data>
+  <data name="MenuAbout" xml:space="preserve"><value>_Info</value></data>
+  <data name="MenuRecentFiles" xml:space="preserve"><value>_Zuletzt geöffnet</value></data>
+  <data name="ToolbarOpen" xml:space="preserve"><value>Öffnen</value></data>
+  <data name="ToolbarSave" xml:space="preserve"><value>Speichern</value></data>
+  <data name="ToolbarUndo" xml:space="preserve"><value>Rückgängig</value></data>
+  <data name="ToolbarRedo" xml:space="preserve"><value>Wiederholen</value></data>
+  <data name="ToolbarAdd" xml:space="preserve"><value>Regel hinzufügen</value></data>
+  <data name="ToolbarDuplicate" xml:space="preserve"><value>Duplizieren</value></data>
+  <data name="ToolbarDelete" xml:space="preserve"><value>Löschen</value></data>
+  <data name="ToolbarUp" xml:space="preserve"><value>Nach oben</value></data>
+  <data name="ToolbarDown" xml:space="preserve"><value>Nach unten</value></data>
+  <data name="SearchHint" xml:space="preserve"><value>Regelname oder -text suchen…</value></data>
+  <data name="TabRules" xml:space="preserve"><value>Regeln</value></data>
+  <data name="TabHex" xml:space="preserve"><value>Hex</value></data>
+  <data name="TabErrors" xml:space="preserve"><value>Fehler</value></data>
+  <data name="TabLog" xml:space="preserve"><value>Protokoll</value></data>
+  <data name="GroupConditions" xml:space="preserve"><value>Bedingungen</value></data>
+  <data name="GroupActions" xml:space="preserve"><value>Aktionen</value></data>
+  <data name="GroupExceptions" xml:space="preserve"><value>Ausnahmen</value></data>
+  <data name="EventReceived" xml:space="preserve"><value>nach Eingang der Nachricht</value></data>
+  <data name="EventSent" xml:space="preserve"><value>nach Senden der Nachricht</value></data>
+  <data name="EventServerReceived" xml:space="preserve"><value>auf dem Server nach Eingang der Nachricht</value></data>
+  <data name="ColumnName" xml:space="preserve"><value>Name</value></data>
+  <data name="ColumnEnabled" xml:space="preserve"><value>Aktiv</value></data>
+  <data name="ColumnEvent" xml:space="preserve"><value>Ereignis</value></data>
+  <data name="UnparsedWarning" xml:space="preserve"><value>Diese Regel enthält Teile, die nicht gelesen werden konnten. Sie bleiben erhalten und werden unverändert zurückgeschrieben.</value></data>
+  <data name="StatusReady" xml:space="preserve"><value>Bereit</value></data>
+  <data name="StatusUnsaved" xml:space="preserve"><value>Ungespeicherte Änderungen</value></data>
+  <data name="StatusLoaded" xml:space="preserve"><value>{0} geladen</value></data>
+  <data name="StatusSaved" xml:space="preserve"><value>{0} gespeichert</value></data>
+  <data name="FilterUnsavableTitle" xml:space="preserve"><value>Nicht speicherbare Regeln</value></data>
+  <data name="FilterUnsavableMessage" xml:space="preserve"><value>Die folgenden Regeln können im gewählten Format nicht gespeichert werden und werden ausgelassen:</value></data>
+  <data name="SaveAsTitle" xml:space="preserve"><value>Speichern unter</value></data>
+  <data name="SaveAsFormat" xml:space="preserve"><value>Format:</value></data>
+  <data name="BackupCreated" xml:space="preserve"><value>Sicherung erstellt: {0}</value></data>
+  <data name="ErrorTitle" xml:space="preserve"><value>Fehler</value></data>
+  <data name="OpenError" xml:space="preserve"><value>Die Datei konnte nicht geöffnet werden:</value></data>
+  <data name="ExportError" xml:space="preserve"><value>Die Datei konnte nicht exportiert werden:</value></data>
+  <data name="ConfirmDelete" xml:space="preserve"><value>Regel "{0}" löschen?</value></data>
+  <data name="ConfirmTitle" xml:space="preserve"><value>Bestätigen</value></data>
+  <data name="RenameTitle" xml:space="preserve"><value>Regel umbenennen</value></data>
+  <data name="AddElementTitle" xml:space="preserve"><value>Element hinzufügen</value></data>
+  <data name="AddElementHint" xml:space="preserve"><value>Element (Bedingungen 2xx, Aktionen 3xx, Ausnahmen 5xx). Für das aktuelle Format nicht unterstützte sind deaktiviert:</value></data>
+  <data name="Files" xml:space="preserve"><value>Outlook-Regeldateien (*.rwz)|*.rwz|Alle Dateien (*.*)|*.*</value></data>
+  <data name="ExportFormats" xml:space="preserve"><value>Textdatei (*.txt)|*.txt|Markdown (*.md)|*.md|JSON (*.json)|*.json|CSV (*.csv)|*.csv</value></data>
+  <data name="AboutTitle" xml:space="preserve"><value>Info</value></data>
+  <data name="AboutText" xml:space="preserve"><value>OutlookRulesReader für Windows</value></data>
+  <data name="NoRuleSelected" xml:space="preserve"><value>Keine Regel ausgewählt.</value></data>
+  <data name="Untitled" xml:space="preserve"><value>Unbenannt</value></data>
+</root>
